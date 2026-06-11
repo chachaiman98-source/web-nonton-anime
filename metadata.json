@@ -1,0 +1,6 @@
+{
+  "name": "Anime Streaming Platform",
+  "description": "Platform streaming anime responsif dengan fitur jadwal, login, riwayat nonton, dan pilihan resolusi video (360p & 480p)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
